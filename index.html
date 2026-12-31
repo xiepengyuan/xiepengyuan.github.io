@@ -15,6 +15,7 @@
 .portrait{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:min(36%,375px);aspect-ratio:1;object-fit:cover;object-position:50% 0%;border-radius:50%;background:linear-gradient(145deg,#f2f7ff,#d9e6ff)}
 @media(max-width:850px){.portrait{right:0;width:36%}}
 @media(max-width:680px){.hero{padding-top:36px}.portrait{top:71px;right:0;transform:none;width:min(32%,134px)}h1{font-size:clamp(34px,10.6vw,54px)}.hero p{margin-top:32px}}
+.company-summary{padding:18px 0 20px;border-bottom:var(--line)}.company-summary p{margin:0;line-height:1.9}.company-summary p+p{margin-top:8px}
 </style></head>
 <body id="top">
 <header><nav><a class="brand" href="#top"><svg viewBox="0 0 36 34" aria-hidden="true"><path stroke="#244fe0" stroke-width="3.6" stroke-linecap="round" d="M3 14v6m6-11v16m6-21v26m6-19v12m6-15v18m6-12v6"/></svg>Pengyuan Xie</a><a href="#work">精选项目</a><a href="#research">合作研究</a><a href="#career">个人经历</a><a href="#awards">获奖荣誉</a><a href="https://github.com/xiepengyuan">GitHub ↗</a></nav></header>
@@ -27,6 +28,7 @@
 <img class="portrait" src="portrait.webp" alt="谢鹏源" fetchpriority="high"></div>
 <section id="work"><h2>精选项目 <span>SELECTED WORK</span></h2>
 <h3 class="company">趣丸科技 · All Voice Lab <time>2024.06 – 2026.05</time></h3>
+<div class="company-summary"><p>我负责趣丸千音视频翻译中的语音合成，独立研发并上线 MuseTTS，解决了 MaskGCT 在实际配音中出现的异常发声和多读问题。模型在业务中运行了一年。</p><p>我与香港中文大学（深圳）武执政老师团队合作，参与 MaskGCT、强化学习、副语言识别和数据清洗研究。随后，我负责与西北工业大学谢磊老师团队的合作，推进 VoiceSculptor、语音理解和说话人识别等研究。</p></div>
 <article><canvas aria-hidden="true"></canvas><div>
 <small>2024.06 – 2025.10</small>
 <h4>MuseTTS · 多语言语音合成</h4>
@@ -40,6 +42,7 @@
 <p>影视对白常混有背景音乐和其他人的声音。为了从中分辨角色的音色与当下的情绪，我负责搭建全片标注流程，并推进声音设计、指令控制和评测。最终的上下文合成模型因业务调整停在设计阶段。</p>
 <details><summary>从影片到声音指令</summary><p>整理约 3,000 部影视与动漫素材，结合镜头检测、多模态说话人识别和 ASR，标注 14 维语音属性，再生成含 12 个字段的结构化描述。</p><p>用渐进式课程微调训练基于 Qwen3-Omni 的 FM-Speech，联合识别语音属性。合作研发 VoiceSculptor，并在 CosyVoice2 架构上实现情绪、副语言和时长控制。评测分别考察模型能否听懂声音、遵循指令并维持音质。</p></details></div></article>
 <h3 class="company">网易互娱 · NetEase Games <time>2020.07 – 2024.06</time></h3>
+<div class="company-summary"><p>我先后在 CC 直播事业部和语音技术部负责语音模型训练与服务部署。合成语音用于虚拟主播、智能客服和短视频配音，识别模型则用于游戏与直播语音审核、主播声纹验证、实时字幕和唱歌检测。</p><p>我还独立搭建了 C++ 音效库，参与网易游戏语音引擎 SDK 的开发，优化回声消除、降噪、自动增益、音频编解码和传输。视觉方向的工作包括移动端视频超分辨率、人脸识别和直播画面识别。</p></div>
 <article><canvas aria-hidden="true"></canvas><div><h4>虚拟主播与智能客服</h4>
 <p>我用主播录音和直播片段训练声音克隆模型，让虚拟主播能读新闻、回应观众。智能客服则需要快速更新话术。我把合成语音和真人录音放进同一项业务测试，调研成功率分别为 <b>40.8% 和 41.1%</b>。</p>
 <details><summary>训练流程与业务测试</summary><p>用语音分离、声纹验证、语音活动检测和 ASR 清洗主播数据，以语音转换扩充样本，训练 VITS、Bert-VITS2 和 GPT-SoVITS 并部署服务。客服模型从 FastSpeech 2 与 HiFi-GAN 迭代到 Bert-VITS2。</p>
@@ -64,7 +67,7 @@
 <section id="career"><h2>个人经历 <span>EXPERIENCE & EDUCATION</span></h2>
 <div class="row"><time>2024.06 – 2026.05</time><div><b>趣丸科技 / 玲光乍现 · All Voice Lab</b><p>资深算法工程师 · 视频翻译、语音合成与产学合作</p></div></div>
 <div class="row"><time>2020.07 – 2024.06</time><div><b>网易互娱 · CC 直播事业部 / 语音技术部</b><p>高级算法工程师 · 语音模型训练、在线服务与游戏语音引擎</p></div></div>
-<div class="row"><time>2019.06 – 2019.09</time><div><b>海康威视 · 生物科技识别部</b><p>算法实习生 · 人脸检测研究</p></div></div>
+<div class="row"><time>2019.06 – 2019.09</time><div><b>海康威视 · 生物科技识别部</b><p>算法实习生</p><p>实习期间，我主要负责研究如何在图像中检测并定位人脸。</p></div></div>
 <div class="row"><time>2013.09 – 2020.07</time><div><b>华南师范大学</b><p>计算机科学与技术硕士（2017 – 2020）<br>软件工程学士（2013 – 2017）</p></div></div></section>
 <section id="awards"><h2>获奖荣誉 <span>TEAM AWARDS</span></h2>
 <div class="awards">
